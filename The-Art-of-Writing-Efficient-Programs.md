@@ -128,3 +128,9 @@ $ clang++ -g -O3 -mavx2 -Wall -pedantic 01_substring_sort_a.C 01_substring_sort.
 $ CPUPROFILE=prof.data CPUPROFILE_FREQUENCY=1000 ./example
 $ pprof --text ./example prof.data
 ```
+
+Produce call graph:
+
+```
+$ google-pprof --pdf ./example prof.data > prof.pdf
+```

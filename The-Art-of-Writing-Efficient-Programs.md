@@ -70,3 +70,30 @@ double duration(timespec a, timespec b) {
               endl;
 }
 ```
+
+## Profilers
+
+### Linux perf profiler
+Uses hardware performance counters & time-based sampling. It doesn't require any instrumentation of the code.
+
+```
+$ perf stat ./example
+Sort time: 87ms (292894 comparisons)
+
+ Performance counter stats for './example':
+
+             89.66 msec task-clock:u              #    0.995 CPUs utilized
+                 0      context-switches:u        #    0.000 K/sec
+                 0      cpu-migrations:u          #    0.000 K/sec
+               210      page-faults:u             #    0.002 M/sec
+         282136715      cycles:u                  #    3.147 GHz
+        1279044290      instructions:u            #    4.53  insn per cycle
+         255987321      branches:u                # 2855.090 M/sec
+            361680      branch-misses:u           #    0.14% of all branches
+
+       0.090112799 seconds time elapsed
+
+       0.088907000 seconds user
+       0.001001000 seconds sys
+```
+```

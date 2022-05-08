@@ -96,4 +96,35 @@ Sort time: 87ms (292894 comparisons)
        0.088907000 seconds user
        0.001001000 seconds sys
 ```
+
+To get a list of events that can be counted:
+
+```
+$ perf list
+```
+
+To collect specific events:
+
+```
+$ perf stat -e cycles,instructions,branches,branch-misses,cache-references,cache-misses ./example
+```
+
+Detailed report:
+```
+$ perf record -c 10000 ./example
+Sort time: 103ms (292894 comparisons)
+[ perf record: Woken up 2 times to write data ]
+[ perf record: Captured and wrote 0.334 MB perf.data (10583 samples) ]
+
+$ perf report
+```
+
+### The Google Performance profiler
+
+Uses hardware performance counters. Requires link-time instrumentation.
+
+```
+$ clang++ -g -O3 -mavx2 -Wall -pedantic 01_substring_sort_a.C 01_substring_sort.C -lprofiler -o example
+$ CPUPROFILE=prof.data CPUPROFILE_FREQUENCY=1000 ./example
+$ pprof --text ./example prof.data
 ```

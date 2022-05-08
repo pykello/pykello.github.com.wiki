@@ -19,8 +19,15 @@ Repo: https://github.com/PacktPublishing/The-Art-of-Writing-Efficient-Programs
 First example:
 
 ```
-clang++ -g -O3 -mavx2 -Wall -pedantic 01_substring_sort_a.C 01_substring_sort.C -o example && ./example
+$ clang++ -g -O3 -mavx2 -Wall -pedantic 01_substring_sort_a.C 01_substring_sort.C -o example && ./example
 ```
 
+Compile & run with profiling data:
+
+```
+$ clang++ -g -O3 -mavx2 -Wall -pedantic 01_substring_sort_a.C 01_substring_sort.C -lprofiler -o example
+$ CPUPROFILE=prof.data ./example
+$ pprof --text ./example prof.data
+```
 
 

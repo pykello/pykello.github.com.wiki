@@ -134,3 +134,49 @@ Produce call graph:
 ```
 $ google-pprof --pdf ./example prof.data > prof.pdf
 ```
+
+## Micro-benchmarking
+### Google Benchmark
+
+```cpp
+#include "benchmark/benchmark.h"
+...
+void BM_loop_int(benchmark::State& state) {
+  /* setup is free ... */
+  const unsigned int N = state.range(0);
+  ...
+  /* ... what is measured goes into the body of benchmarking loop */
+  for (auto _ : state) {
+     benchmark::DoNotOptimize(compare_int(s1, s2));
+  }
+  state.SetItemsProcessed(N*state.iterations());
+}
+BENCHMARK(BM_loop_int)->Arg(1<<20);
+BENCHMARK_MAIN();
+```
+
+```
+$ GBENCH_DIR=/usr/local
+$ clang++ -g -O3 -mavx2 -Wall -pedantic -I$GBENCH_DIR/include 10_compare_mbm.C  $GBENCH_DIR/lib64/libbenchmark.a -pthread -lrt -lm -o benchmark
+```
+
+```
+$ ./benchmark --benchmark_repetitions=10 --benchmark_report_aggregates_only=true
+2022-05-10T00:22:26-04:00
+Running ./benchmark
+Run on (8 X 3400 MHz CPU s)
+CPU Caches:
+  L1 Data 32 KiB (x4)
+  L1 Instruction 32 KiB (x4)
+  L2 Unified 256 KiB (x4)
+  L3 Unified 6144 KiB (x1)
+Load Average: 0.00, 0.00, 0.00
+***WARNING*** CPU scaling is enabled, the benchmark real time measurements may be noisy and will incur extra overhead.
+-------------------------------------------------------------------------------------
+Benchmark                           Time             CPU   Iterations UserCounters...
+-------------------------------------------------------------------------------------
+BM_loop_int/1048576_mean       329182 ns       328729 ns           10 items_per_second=3.18979G/s
+BM_loop_int/1048576_median     329079 ns       328632 ns           10 items_per_second=3.19073G/s
+BM_loop_int/1048576_stddev        328 ns          323 ns           10 items_per_second=3.13026M/s
+BM_loop_int/1048576_cv           0.10 %          0.10 %            10 items_per_second=0.10%
+```

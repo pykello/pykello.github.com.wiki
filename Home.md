@@ -2,6 +2,9 @@ Welcome to the pykello.github.com wiki!
 
 Books to read:
 
+Hardware:
+* Inside the Machine
+
 Performance:
 
 * The Art of Writing Efficient Programs (Reading)

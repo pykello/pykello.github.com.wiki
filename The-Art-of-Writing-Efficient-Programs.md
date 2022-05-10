@@ -180,3 +180,33 @@ BM_loop_int/1048576_median     329079 ns       328632 ns           10 items_per_
 BM_loop_int/1048576_stddev        328 ns          323 ns           10 items_per_second=3.13026M/s
 BM_loop_int/1048576_cv           0.10 %          0.10 %            10 items_per_second=0.10%
 ```
+
+
+# Chapter 3: CPU Architecture, Resources, and Performance
+
+## Instruction Level Parallelism
+
+CPU can execute multiple instructions at a time:
+
+![](https://learning.oreilly.com/api/v2/epubs/urn:orm:book:9781800208117/files/image/Figure_3.9_B16229.jpg)
+![](https://learning.oreilly.com/api/v2/epubs/urn:orm:book:9781800208117/files/image/Figure_3.8_B16229.jpg)
+
+### LLVM-MCA
+
+```cpp
+#define MCA_START __asm volatile("# LLVM-MCA-BEGIN");
+#define MCA_END __asm volatile("# LLVM-MCA-END");
+           …
+         for (size_t i = 0; i < N; ++i) {
+MCA_START
+                 a1 += p1[i] + p2[i];
+MCA_END
+           }
+```
+
+The analyzer assumes that the selected code fragment runs in a loop.
+
+
+```
+$ clang++-11 01_superscalar.C -g -O3 -mavx2 --std=c++17 -mllvm -x86-asm-syntax=intel -S -o - | llvm-mca-11 -mcpu=core-avx2 --timeline -o 1.txt
+```

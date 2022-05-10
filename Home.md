@@ -6,6 +6,7 @@ Hardware:
 * Inside the Machine
 * [Modern Microprocessors](https://www.lighterra.com/papers/modernmicroprocessors/)
 * [Intel's Sandy Bridge Microarchitecture](https://www.realworldtech.com/sandy-bridge/)
+* [The microarchitecture of Intel, AMD, and VIA CPUs](https://agner.org/optimize/microarchitecture.pdf)
 
 Performance:
 

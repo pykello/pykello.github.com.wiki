@@ -210,3 +210,9 @@ The analyzer assumes that the selected code fragment runs in a loop.
 ```
 $ clang++-11 01_superscalar.C -g -O3 -mavx2 --std=c++17 -mllvm -x86-asm-syntax=intel -S -o - | llvm-mca-11 -mcpu=core-avx2 --timeline -o 1.txt
 ```
+
+### Data dependencies & pipelining
+
+**Register renaming: ** The register names you see in the program, are not the real register names, they are mapped by the CPU to the actual physical registers. The same name, can be mapped to different registers that all have the same size and functionality.
+
+**loop unrolling: ** usually done by compiler, but can be done in hardware to deal with data dependencies.

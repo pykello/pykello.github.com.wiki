@@ -213,6 +213,15 @@ $ clang++-11 01_superscalar.C -g -O3 -mavx2 --std=c++17 -mllvm -x86-asm-syntax=i
 
 ### Data dependencies & pipelining
 
-**Register renaming: ** The register names you see in the program, are not the real register names, they are mapped by the CPU to the actual physical registers. The same name, can be mapped to different registers that all have the same size and functionality.
+**Pipelining**
 
-**loop unrolling: ** usually done by compiler, but can be done in hardware to deal with data dependencies.
+**Register renaming:** The register names you see in the program, are not the real register names, they are mapped by the CPU to the actual physical registers. The same name, can be mapped to different registers that all have the same size and functionality.
+
+**loop unrolling:** usually done by compiler, but can be done in hardware to deal with data dependencies.
+
+**Out-of-order execution**
+
+### Pipelining and branches
+
+Many processors have some sort of **conditional add** or **conditional move** (cmove) which can make the program sequential.
+

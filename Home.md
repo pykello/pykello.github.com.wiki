@@ -1,5 +1,8 @@
 Welcome to the pykello.github.com wiki!
 
+People to follow:
+* Gunnary Morling: Debezium, distributed cache, ...
+
 Books to read:
 
 Hardware:

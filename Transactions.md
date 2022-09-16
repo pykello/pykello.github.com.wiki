@@ -10,7 +10,7 @@
 ## Daniel J. Abadi
 [Part 1](https://fauna.com/blog/introduction-to-transaction-isolation-levels)
 
-###Database Isolation**
+### Database Isolation
 
 * As if no concurrent running xacts, while running xacts concurrently.
 * Problems of perfect isolation, even in well-designed systems

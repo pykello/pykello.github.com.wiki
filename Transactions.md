@@ -1,3 +1,12 @@
+# Why Serializable Isolation isn't default?
+## Dan Ports
+[screenshot](https://user-images.githubusercontent.com/628106/190708957-38d9a34c-f379-475d-8776-c1d699453041.png)
+* Academic Researchers: SERIALIZABLE isn’t the default? But everyone enables it first thing, right?
+* database users: SERIALIZABLE exists?
+
+![image](https://user-images.githubusercontent.com/628106/190709163-b54092fb-c7e8-4493-a8f4-d9b500e2ebf1.png)
+
+
 # Saga
 References:
 * [Azure/Architecture/Saga](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/saga/saga)

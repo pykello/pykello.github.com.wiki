@@ -22,3 +22,6 @@ Pivot:
 * Go/no-go point in a saga. If the pivot xact commits, the saga runs until completion. Can be neither compensable nor retriable. It can be the last compensable xact or the first retriable xact.
 * All xacts after pivot are retriable and guaranteed to succeed.
 
+## Implementation
+* **Choreography** exchange messages without a central broker
+* **Orchestration** central coordinator

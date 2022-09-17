@@ -27,9 +27,11 @@ Two schools of thought:
 ![image](https://user-images.githubusercontent.com/628106/190709163-b54092fb-c7e8-4493-a8f4-d9b500e2ebf1.png)
 
 ## Daniel J. Abadi
+
+### Part 1
 [Part 1](https://fauna.com/blog/introduction-to-transaction-isolation-levels)
 
-### Database Isolation
+#### Database Isolation
 
 * As if no concurrent running xacts, while running xacts concurrently.
 * Problems of perfect isolation, even in well-designed systems
@@ -37,27 +39,21 @@ Two schools of thought:
   * Throughput (xacts/sec)
 * Isolation levels: trade-offs
 
-### Anomalies
+#### Anomalies
 1. Read old inventory
 2. New inventory = old inventory - 1
 3. Orders = Orders + 1
 
 If initial inventory was 42, then at all times #inventory+#orders=42.
 
-#### Lost update anomaly
-2 concurrent xacts write 41 & increase orders by 1 (=43)
+* **Lost update anomaly**. 2 concurrent xacts write 41 & increase orders by 1 (=43)
+* **Dirty write anomaly**
+* **Dirty read anomaly**. If the value of updated inventory was visible between 2 & 3
+* **Non-repeatable read anomaly**. Same read returns different values
+* **Phantom read anomaly**. Additional records appear
+* **Write-skew**
 
-#### Dirty write anomaly
-#### Dirty read anomaly
-If the value of updated inventory was visible between 2 & 3
-
-#### Non-repeatable read anomaly
-Same read returns different values
-
-#### Phantom read anomaly
-Additional records appear
-
-### Caveats
+#### Caveats
 1. Not all databases mean the same by SERIALIZABLE
 2. In a well-designed system perf difference between SERIALIZABLE and READ COMMITTED can be negligible.
    ([paper](http://www.vldb.org/pvldb/vol10/p613-faleiro.pdf))

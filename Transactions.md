@@ -63,7 +63,19 @@ If initial inventory was 42, then at all times #inventory+#orders=42.
 Related paper: [ACIDRain](http://www.bailis.org/papers/acidrain-sigmod2017.pdf)
 
 ### Part 2. Correctness Anomalies Under Serializable Isolation
+[link](https://fauna.com/blog/demystifying-database-systems-correctness-anomalies-under-serializable-isolation)
+
 In distributed & replicated systems new bugs appeared. We needed stronger guarantees than Serializable Isolation.
+
+Example: Alice has a balance of $50, replicated in 2 regions. Replication usually isn't synchronous. What happens if withdraw happens concurrently in 2 regions?
+
+Even in a serial order anomaly can happen.
+
+#### One Copy Serializability (1SR)
+Equivalent to serializability in an unreplicated system with "one copy" of every item.
+
+Guarantees **some serial order**, no constraints of what that serial order is. Later xacts are allowed to be processed before earlier ones.
+
 
 # Saga
 References:

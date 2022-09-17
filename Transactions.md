@@ -38,6 +38,11 @@ Same read returns different values
 #### Phantom read anomaly
 Additional records appear
 
+### Caveats
+1. Not all databases mean the same by SERIALIZABLE
+2. In a well-designed system perf difference between SERIALIZABLE and READ COMMITTED can be negligible.
+3. Different classes of anomaly in SERIALIZABLE class in dist systems.
+
 # Saga
 References:
 * [Azure/Architecture/Saga](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/saga/saga)

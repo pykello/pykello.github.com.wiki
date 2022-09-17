@@ -76,6 +76,9 @@ Equivalent to serializability in an unreplicated system with "one copy" of every
 
 Guarantees **some serial order**, no constraints of what that serial order is. Later xacts are allowed to be processed before earlier ones.
 
+### Anomalies
+* **Stale Read**. Read a value back in time
+* **Causal Reverse**. 
 
 # Saga
 References:

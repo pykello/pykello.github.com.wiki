@@ -62,6 +62,9 @@ If initial inventory was 42, then at all times #inventory+#orders=42.
 
 Related paper: [ACIDRain](http://www.bailis.org/papers/acidrain-sigmod2017.pdf)
 
+### Part 2. Correctness Anomalies Under Serializable Isolation
+In distributed & replicated systems new bugs appeared. We needed stronger guarantees than Serializable Isolation.
+
 # Saga
 References:
 * [Azure/Architecture/Saga](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/saga/saga)

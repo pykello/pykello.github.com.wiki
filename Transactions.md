@@ -18,6 +18,26 @@
   * Throughput (xacts/sec)
 * Isolation levels: trade-offs
 
+### Anomalies
+1. Read old inventory
+2. New inventory = old inventory - 1
+3. Orders = Orders + 1
+
+If initial inventory was 42, then at all times #inventory+#orders=42.
+
+#### Lost update anomaly
+2 concurrent xacts write 41 & increase orders by 1 (=43)
+
+#### Dirty write anomaly
+#### Dirty read anomaly
+If the value of updated inventory was visible between 2 & 3
+
+#### Non-repeatable read anomaly
+Same read returns different values
+
+#### Phantom read anomaly
+Additional records appear
+
 # Saga
 References:
 * [Azure/Architecture/Saga](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/saga/saga)

@@ -41,6 +41,7 @@ Additional records appear
 ### Caveats
 1. Not all databases mean the same by SERIALIZABLE
 2. In a well-designed system perf difference between SERIALIZABLE and READ COMMITTED can be negligible.
+   ([paper](http://www.vldb.org/pvldb/vol10/p613-faleiro.pdf))
 3. Different classes of anomaly in SERIALIZABLE class in dist systems.
 
 # Saga

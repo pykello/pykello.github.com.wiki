@@ -44,6 +44,8 @@ Additional records appear
    ([paper](http://www.vldb.org/pvldb/vol10/p613-faleiro.pdf))
 3. Different classes of anomaly in SERIALIZABLE class in dist systems.
 
+Related paper: [ACIDRain](http://www.bailis.org/papers/acidrain-sigmod2017.pdf)
+
 # Saga
 References:
 * [Azure/Architecture/Saga](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/saga/saga)

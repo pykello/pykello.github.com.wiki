@@ -1,3 +1,22 @@
+# Seattle Report 2022
+[link](https://dl.acm.org/doi/fullHtml/10.1145/3524284)
+What changes?
+* Increased complexity & variability of failure scenarios
+* Increase communication latency
+* Increased performance variability
+
+This has resulted in trade-offs in:
+* Consistency level
+* Isolation level
+* Availability
+* Latency
+* Through-put under contention
+* Elasticity & scalability
+
+Two schools of thought:
+* Hard to process at scale, reduce consistency & isolation guarantees. At the cost of increased developer consistency.
+* Cost of bug-free application is high unless strong consistency & isolation. Therefore don't sacrifice correctness guarantees, and increase perf as much as you can.
+
 # Why Serializable Isolation isn't default?
 ## Dan Ports
 [screenshot](https://user-images.githubusercontent.com/628106/190708957-38d9a34c-f379-475d-8776-c1d699453041.png)

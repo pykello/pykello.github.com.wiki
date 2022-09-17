@@ -77,13 +77,16 @@ Equivalent to serializability in an unreplicated system with "one copy" of every
 Guarantees **some serial order**, no constraints of what that serial order is. Later xacts are allowed to be processed before earlier ones.
 
 #### Anomalies
-* **Stale Read**. Read a value back in time
-* **Causal Reverse**. 
+* **Stale Read**/**Immortal Writes**. Read a value back in time
+* **Causal Reverse**. Later write which was caused by an earlier write, time travels to before the earlier write. Can happen in sharded/partitioned databases.
 
 Examples:
  * 2021/08: [Aurora returning stale read](https://medium.com/geekculture/stale-read-on-aurora-version-2-07-3-f69a38c7cce1)
  * 2015/04: [MongoDB stale reads](https://aphyr.com/posts/322-jepsen-mongodb-stale-reads)
  * [Spanner allows stale reads for performance](https://cloud.google.com/spanner/docs/reads)
+
+#### Strict Serializable
+Avoids the above anomalies
 
 # Saga
 References:

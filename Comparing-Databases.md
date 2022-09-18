@@ -50,3 +50,4 @@ tpc-c:
  * StockLevel: 118 tps
  * Overall: 217 tps
 
+Link 2: [Very poor performance in comparison to Postgresql](https://github.com/yugabyte/yugabyte-db/issues/10108)

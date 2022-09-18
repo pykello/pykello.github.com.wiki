@@ -143,13 +143,13 @@ Pivot:
 * **Orchestration** central coordinator
 
 # More Anomaly examples
-## [A Read-Only Transaction Anomaly Under Snapshot Isolation](https://sigmodrecord.org/publications/sigmodRecord/0409/2.ROAnomONeil.pdf)
+* [A Read-Only Transaction Anomaly Under Snapshot Isolation](https://sigmodrecord.org/publications/sigmodRecord/0409/2.ROAnomONeil.pdf)
 
-## [Automating the Detection of Snapshot Isolation Anomalies](https://www.vldb.org/conf/2007/papers/industrial/p1263-jorwekar.pdf)
+* [Automating the Detection of Snapshot Isolation Anomalies](https://www.vldb.org/conf/2007/papers/industrial/p1263-jorwekar.pdf)
 
 # Highly Available Transactions
-## [Highly Available Transactions: Virtues and Limitations](http://mpaxos.com/teaching/ds/19fa/readings/hat.pdf)
+* [Highly Available Transactions: Virtues and Limitations](http://mpaxos.com/teaching/ds/19fa/readings/hat.pdf)
 
 # Hight Performance Transactions
-## [Eris: Coordination-Free Consistent Transactions Using In-Network Concurrency Control](https://dl.acm.org/doi/pdf/10.1145/3132747.3132751)
-TODO
+* [Eris: Coordination-Free Consistent Transactions Using In-Network Concurrency Control](https://dl.acm.org/doi/pdf/10.1145/3132747.3132751)
+* [No compromises: distributed transactions with consistency, availability, and performance](https://dl.acm.org/doi/pdf/10.1145/2815400.2815425)

@@ -15,3 +15,20 @@ Dimensions:
  * Security
  * Scalability
    * DynamoDB: significant operational work for customers vs. Fauna
+
+# CockroachDB vs. Postgres & MongoDB
+Link: [CockroachDB in Comparison](https://www.cockroachlabs.com/docs/stable/cockroachdb-in-comparison.html)
+
+Interesting Dimensions:
+ * Distributed Transactions
+   * MongoDB: Lightweight transactions only
+ * Isolation
+   * MongoDB: Eventual consistent default, read uncommitted highest. Allows snapshot read.
+ * Potential data issues
+   * MongoDB: Dirty reads, phantom reads, non-repeatable reads, write skew
+ * Cost-based optimization
+   * MongoDB: No
+ * Geo-partitioning
+   * Cockroach: Yes, row-level
+   * MongoDB: No
+ * Multi-cloud

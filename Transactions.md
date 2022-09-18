@@ -144,7 +144,6 @@ Pivot:
 
 # More Anomaly examples
 * [A Read-Only Transaction Anomaly Under Snapshot Isolation](https://sigmodrecord.org/publications/sigmodRecord/0409/2.ROAnomONeil.pdf)
-
 * [Automating the Detection of Snapshot Isolation Anomalies](https://www.vldb.org/conf/2007/papers/industrial/p1263-jorwekar.pdf)
 
 # Highly Available Transactions

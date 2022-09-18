@@ -88,6 +88,32 @@ Examples:
 #### Strict Serializable
 Avoids the above anomalies
 
+# Oracle Serializable ?
+
+```sql
+create table t(a int);
+insert into t values(1);
+insert into t values(2);
+insert into t values(3);
+
+-- session 1
+set transaction isolation level serializable;
+select * from t where a = 1;
+-- session 2
+set transaction isolation level serializable;
+select * from t where a = 2;
+-- session 1
+update t set a = 4 where a = 2;
+-- session 2
+update t set a = 5 where a = 1;
+-- session 1
+commit;
+-- session 2
+commit;
+```
+
+The above fails in postgres but succeeds in oracle.
+
 # Saga
 References:
 * [Azure/Architecture/Saga](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/saga/saga)

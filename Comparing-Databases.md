@@ -37,4 +37,16 @@ Interesting Dimensions:
 Link 1: [Bringing Truth to Competitive Benchmark Claims – YugabyteDB vs CockroachDB, Part 2](https://www.yugabyte.com/blog/yugabytedb-vs-cockroachdb-bringing-truth-to-performance-benchmark-claims-part-2/#tldr)
 ![image](https://user-images.githubusercontent.com/628106/190889767-f1aecd3e-64d5-4dfb-a534-6e8511ef1d5d.png)
 
-Link2: [Compare YugabyteDB to other databases](https://docs.yugabyte.com/preview/faq/comparisons/)
+Link 2: [Compare YugabyteDB to other databases](https://docs.yugabyte.com/preview/faq/comparisons/)
+
+# Yugabyte benchmark
+Link 1: [Achieving 10x Better Distributed SQL Performance in YugabyteDB 2.1](https://www.yugabyte.com/blog/achieving-10x-better-distributed-sql-performance-in-yugabytedb-2-1/)
+
+tpc-c:
+ * NewOrder: 154 tps
+ * Payment: 672 tps
+ * OrderStatus: 3059 tps
+ * Delivery: 55 tps
+ * StockLevel: 118 tps
+ * Overall: 217 tps
+

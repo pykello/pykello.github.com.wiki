@@ -153,3 +153,5 @@ Pivot:
 # Hight Performance Transactions
 * [Eris: Coordination-Free Consistent Transactions Using In-Network Concurrency Control](https://dl.acm.org/doi/pdf/10.1145/3132747.3132751)
 * [No compromises: distributed transactions with consistency, availability, and performance](https://dl.acm.org/doi/pdf/10.1145/2815400.2815425)
+* [Calvin: Fast Distributed Transactions for Partitioned Database Systems](https://www.cs.princeton.edu/courses/archive/fall19/cos418/papers/calvin.pdf)
+* [Fast General Distributed Transactions with Opacity](https://ashamis.github.io/files/fast-general-distributed-transactions-with-opacity.pdf)

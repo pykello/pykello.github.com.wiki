@@ -151,6 +151,5 @@ Pivot:
 ## [Highly Available Transactions: Virtues and Limitations](http://mpaxos.com/teaching/ds/19fa/readings/hat.pdf)
 
 # Hight Performance Transactions
-## [Eris: Coordination-Free Consistent Transactions
-Using In-Network Concurrency Control](https://dl.acm.org/doi/pdf/10.1145/3132747.3132751)
+## [Eris: Coordination-Free Consistent Transactions Using In-Network Concurrency Control](https://dl.acm.org/doi/pdf/10.1145/3132747.3132751)
 TODO

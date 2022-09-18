@@ -32,3 +32,9 @@ Interesting Dimensions:
    * Cockroach: Yes, row-level
    * MongoDB: No
  * Multi-cloud
+
+# Yugabyte vs. Cockroach
+Link 1: [Bringing Truth to Competitive Benchmark Claims – YugabyteDB vs CockroachDB, Part 2](https://www.yugabyte.com/blog/yugabytedb-vs-cockroachdb-bringing-truth-to-performance-benchmark-claims-part-2/#tldr)
+![image](https://user-images.githubusercontent.com/628106/190889767-f1aecd3e-64d5-4dfb-a534-6e8511ef1d5d.png)
+
+Link2: [Compare YugabyteDB to other databases](https://docs.yugabyte.com/preview/faq/comparisons/)

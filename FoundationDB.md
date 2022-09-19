@@ -90,3 +90,5 @@ Use interfaces for system calls so we can simulate them:
  * INetwork -> Net2 vs SimNetwork
  * IConnection -> FlowConnection vs SimConnection
  * IAsyncFile -> AsyncFileKAIO vs SimFile
+
+For randomness, use a deterministic random number generator

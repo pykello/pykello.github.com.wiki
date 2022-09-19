@@ -45,3 +45,8 @@ Werner Vogles 2013
 * Enable abstractions and __many data models__
 * Deliver high per-node __performance__
 
+**Decomposition into Stages**
+* Accept client transactions
+* Apply concurrency control
+* Write to transaction logs
+* Update persistent data representation

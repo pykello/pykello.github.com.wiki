@@ -63,3 +63,4 @@ FDB:
   * Causal reads (never re-order a read-transaction)
 * Mix of OCC & snapshot isolation
  
+Snowflake uses FDB for metadata storage

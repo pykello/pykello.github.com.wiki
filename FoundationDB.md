@@ -29,3 +29,9 @@ Werner Vogles on data inconsistency:
 > Data inconsistency in large-scale reliable distributed systems has to be tolerated ...
 > [for performance and to handle faults]
 
+CAP_2008 conclusions?
+* Scaling requires distributed design
+* Distributed requires high availibility
+* Availability requires no C
+
+**CAP availability != High availability**

@@ -35,3 +35,6 @@ CAP_2008 conclusions?
 * Availability requires no C
 
 **CAP availability != High availability**
+
+Werner Vogles 2013
+> Achieving strict consistency can come at a **cost** in update or read **latency**, and may result in lower **throughput**...

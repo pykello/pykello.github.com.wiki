@@ -23,3 +23,4 @@ Remove/decouple data models:
    * relational
    * ...
  * Without requiring separate physical dbs
+ * **Pull the data-structures out of the engine**

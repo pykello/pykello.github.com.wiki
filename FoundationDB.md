@@ -52,3 +52,14 @@ Werner Vogles 2013
 * Update persistent data representation
 
 FoundationDB has done a lot of engineering work to make each of the stages scalable & fault tolerant. With high performance.
+
+## Talk: Testing Distributed Systems with Deterministic Simulation
+[Link](https://youtu.be/OJb8A6h9jQQ)
+
+FDB:
+* Distributed kv store
+* Strong guarantees:
+  * Serializable transactions across whole keyspace
+  * Causal reads (never re-order a read-transaction)
+* Mix of OCC & snapshot isolation
+ 

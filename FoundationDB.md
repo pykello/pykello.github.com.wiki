@@ -102,3 +102,5 @@ Difficulties
  * System status
  * The value of uninitialized memory
  * ...
+
+Output random seed at the end of test, so if someone introduces non-determinism, we catch it.

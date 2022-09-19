@@ -24,4 +24,4 @@ Why this paper?
 Setup:
 * Regions all around the world
 * Each region has web servers & storage
-* **Big point: ** Low latency via user contacting nearest region
+* **Big point:** Low latency via user contacting nearest region

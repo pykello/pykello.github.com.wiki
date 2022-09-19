@@ -13,3 +13,13 @@ but no ACID transactions!
 Why ACID?
  * **Bugs don't appear under concurrency!**
  * Reason locally rather than globally. Think about the invariants, and check if xact maintains them.
+
+Remove/decouple data models
+ * We have a db with ACID
+ * ... which provides polyglot data models & APIs
+   * Key-Value,
+   * Graph
+   * column-oriented
+   * relational
+   * ...
+ * Without requiring separate physical dbs

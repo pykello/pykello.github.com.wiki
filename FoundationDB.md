@@ -24,3 +24,8 @@ Remove/decouple data models:
    * ...
  * Without requiring separate physical dbs
  * **Pull the data-structures out of the engine**
+
+Werner Vogles on data inconsistency:
+> Data inconsistency in large-scale reliable distributed systems has to be tolerated ...
+> [for performance and to handle faults]
+

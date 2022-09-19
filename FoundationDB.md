@@ -92,3 +92,13 @@ Use interfaces for system calls so we can simulate them:
  * IAsyncFile -> AsyncFileKAIO vs SimFile
 
 For randomness, use a deterministic random number generator
+
+Difficulties
+ * ...
+ * CPU cycles
+ * Free space on disk
+ * Memory footprint of program
+ * Disk latencies
+ * System status
+ * The value of uninitialized memory
+ * ...

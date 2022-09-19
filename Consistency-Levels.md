@@ -25,3 +25,4 @@ Setup:
 * Regions all around the world
 * Each region has web servers & storage
 * **Big point:** Low latency via user contacting nearest region
+* Each region has **all data**

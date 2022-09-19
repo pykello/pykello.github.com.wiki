@@ -75,6 +75,6 @@ Difficulties in testing Distributed Systems:
 
 **Deterministic Simulation**
 * Control randomness
- 1. Single-threaded concurrency
- 2. Simulated implementation of all external communication
- 3. Determinism
+  1. Single-threaded concurrency
+  2. Simulated implementation of all external communication
+  3. Determinism

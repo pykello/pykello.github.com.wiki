@@ -82,6 +82,6 @@ Difficulties in testing Distributed Systems:
 With its own programming language **FLOW**
  * Extension to C++
    * Implementes stackless coroutines
-   * Adds a few keywords
+   * Adds a few keywords (ACTOR, wait, waitNext, ...)
    * Similar to async/await in C#, Python, ...
  * ActorCompiler compiles flow files to C++ files

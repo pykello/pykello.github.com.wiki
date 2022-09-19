@@ -44,3 +44,4 @@ Internals
 
 ### Tutorials
 * [A minimal distributed key-value database with Hashicorp's Raft library](https://notes.eatonphil.com/minimal-key-value-store-with-hashicorp-raft.html)
+* [A distributed key value store in under 1000 lines](https://github.com/geohot/minikeyvalue)

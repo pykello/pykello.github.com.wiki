@@ -3,8 +3,8 @@ Link: [Demystifying Database Systems, Part 3: Introduction to Consistency Levels
 # CAP
 
 ## PNUTS vs CAP
-Link: [Problems with CAP, and Yahoo's little known NoSQL system](http://dbmsmusings.blogspot.com/2010/04/problems-with-cap-and-yahoos-little.html)
-Paper: [PNUTS: Yahoo!’s Hosted Data Serving Platform](http://nil.csail.mit.edu/6.824/2015/papers/cooper-pnuts.pdf)
+* Link: [Problems with CAP, and Yahoo's little known NoSQL system](http://dbmsmusings.blogspot.com/2010/04/problems-with-cap-and-yahoos-little.html)
+* Paper: [PNUTS: Yahoo!’s Hosted Data Serving Platform](http://nil.csail.mit.edu/6.824/2015/papers/cooper-pnuts.pdf)
 
 (YCSB was developed for PNUTS)
 

@@ -54,7 +54,8 @@ Werner Vogles 2013
 FoundationDB has done a lot of engineering work to make each of the stages scalable & fault tolerant. With high performance.
 
 ## Talk: Testing Distributed Systems with Deterministic Simulation
-[Link](https://youtu.be/OJb8A6h9jQQ)
+* [Youtube Link](https://youtu.be/OJb8A6h9jQQ)
+* [Example Test](https://github.com/apple/foundationdb/blob/f47b64c1c1d941328082212e51e020805913c1d0/tests/fast/BackupS3BlobCorrectness.toml#L25)
 
 FDB:
 * Distributed kv store

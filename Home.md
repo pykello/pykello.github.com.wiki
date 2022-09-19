@@ -1,10 +1,22 @@
+# Table of Contents
 Welcome to the pykello.github.com wiki!
 
+## Databases
+ * [Consistency Levels](https://github.com/pykello/pykello.github.com/wiki/Consistency-Levels)
+ * [Comparing Databases](https://github.com/pykello/pykello.github.com/wiki/Comparing-Databases)
+ * [Transactions](https://github.com/pykello/pykello.github.com/wiki/Transactions)
+
+## Computer Architecture & Performance
+ * [The Art of Writing Efficient Programs](https://github.com/pykello/pykello.github.com/wiki/The-Art-of-Writing-Efficient-Programs)
+ * [CPU](https://github.com/pykello/pykello.github.com/wiki/CPU)
+
+## Resources
+
+### Twitter
 People to follow:
 * Gunnar Morling: Debezium, distributed cache, ...
 
-Books to read:
-
+### Books
 Hardware:
 * Inside the Machine
 * [Modern Microprocessors](https://www.lighterra.com/papers/modernmicroprocessors/)

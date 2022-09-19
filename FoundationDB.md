@@ -50,3 +50,5 @@ Werner Vogles 2013
 * Apply concurrency control
 * Write to transaction logs
 * Update persistent data representation
+
+FoundationDB has done a lot of engineering work to make each of the stages scalable & fault tolerant. With high performance.

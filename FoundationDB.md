@@ -78,3 +78,10 @@ Difficulties in testing Distributed Systems:
   1. Single-threaded concurrency
   2. Simulated implementation of all external communication
   3. Determinism
+
+With its own programming language **FLOW**
+ * Extension to C++
+   * Implementes stackless coroutines
+   * Adds a few keywords
+   * Similar to async/await in C#, Python, ...
+ * ActorCompiler compiles flow files to C++ files

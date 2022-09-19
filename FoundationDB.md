@@ -67,3 +67,14 @@ Snowflake uses FDB for metadata storage
 
 Edsger W. Dijkstra
 > Program testing can be used to show the presence of bugs, but never to show their absence!
+
+Difficulties in testing Distributed Systems:
+* Slow Network vs. Dead Machine
+* Message Reordering
+* Randomness: Reproduction is very difficult, changing timing changes behaviour
+
+**Deterministic Simulation**
+* Control randomness
+ 1. Single-threaded concurrency
+ 2. Simulated implementation of all external communication
+ 3. Determinism

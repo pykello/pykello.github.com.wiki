@@ -38,3 +38,10 @@ CAP_2008 conclusions?
 
 Werner Vogles 2013
 > Achieving strict consistency can come at a **cost** in update or read **latency**, and may result in lower **throughput**...
+
+**Plan**
+* Maintain both __scalability__ and __fault tolerance__
+* CP system with __global ACID transactions__
+* Enable abstractions and __many data models__
+* Deliver high per-node __performance__
+

@@ -85,3 +85,8 @@ With its own programming language **FLOW**
    * Adds a few keywords (ACTOR, wait, waitNext, ...)
    * Similar to async/await in C#, Python, ...
  * ActorCompiler compiles flow files to C++ files
+
+Use interfaces for system calls so we can simulate them:
+ * INetwork -> Net2 vs SimNetwork
+ * IConnection -> FlowConnection vs SimConnection
+ * IAsyncFile -> AsyncFileKAIO vs SimFile

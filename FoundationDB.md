@@ -64,3 +64,6 @@ FDB:
 * Mix of OCC & snapshot isolation
  
 Snowflake uses FDB for metadata storage
+
+Edsger W. Dijkstra
+> Program testing can be used to show the presence of bugs, but never to show their absence!

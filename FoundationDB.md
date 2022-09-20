@@ -105,3 +105,10 @@ Difficulties
  * ...
 
 Output random seed at the end of test, so if someone introduces non-determinism, we catch it.
+
+## Talk: Build Anything with FoundationDB
+[Youtube Link](https://www.youtube.com/watch?v=64UzH5p-bw0)
+
+Dave Scherer on FoundationDB
+> I wanted a house, but I got a pile of drywall and 2x4 framing studs.
+

@@ -112,3 +112,12 @@ Dave Scherer on FoundationDB
 "C" in ACID:
 * Your program brings the database from one valid state to another valid state.
 
+## The Paper
+[FoundationDB: A Distributed Key Value Store](https://www.foundationdb.org/files/fdb-paper.pdf)
+
+* Initially, all NoSQL databases gave up consistency. Now, Cassandra, MongoDB, Couchbase support some form of ACID
+* Most databases bundle storage engine, data model, and query language. FDB takes a **modular** approach: A highly scalable, minimal storage engine, with minimal chosen set of features.
+* 
+
+## Record Layer Paper
+[FoundationDB Record Layer: A Multi-Tenant Structured Datastore](https://www.foundationdb.org/files/record-layer-paper.pdf)

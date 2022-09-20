@@ -42,6 +42,15 @@ Internals
 * Windows Internals, volume 1
 * Windows Internals, volume 2
 
+Programming Languages
+* [OCaml Programming: Correct + Efficient + Beautiful](https://cs3110.github.io/textbook/cover.html)
+
+
 ### Tutorials
 * [A minimal distributed key-value database with Hashicorp's Raft library](https://notes.eatonphil.com/minimal-key-value-store-with-hashicorp-raft.html)
 * [A distributed key value store in under 1000 lines](https://github.com/geohot/minikeyvalue)
+
+## StackOverflow
+* [What is important when optimising for the CPU cache (in C)?](https://softwareengineering.stackexchange.com/questions/125874/what-is-important-when-optimising-for-the-cpu-cache-in-c)
+* [Why are elementwise additions much faster in separate loops than in a combined loop?](https://stackoverflow.com/questions/8547778/why-are-elementwise-additions-much-faster-in-separate-loops-than-in-a-combined-l)
+* [user:Mysticial](https://stackoverflow.com/users/922184/mysticial)

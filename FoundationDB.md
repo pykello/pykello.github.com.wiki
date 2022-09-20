@@ -117,7 +117,10 @@ Dave Scherer on FoundationDB
 
 * Initially, all NoSQL databases gave up consistency. Now, Cassandra, MongoDB, Couchbase support some form of ACID
 * Most databases bundle storage engine, data model, and query language. FDB takes a **modular** approach: A highly scalable, minimal storage engine, with minimal chosen set of features.
-* 
+* No structured semantics, no query language, no data model or schema management, no secondary indexes. Uses layers to provide extra abstractions:
+  * Record Layer: relational
+  * JanusGraph
+  * CouchDB is being rebuilt on top of FDB
 
 ## Record Layer Paper
 [FoundationDB Record Layer: A Multi-Tenant Structured Datastore](https://www.foundationdb.org/files/record-layer-paper.pdf)

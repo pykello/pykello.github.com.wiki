@@ -1,0 +1,7 @@
+* [A Skeptics Guide to Graph Databases - David Bechberger](https://youtu.be/yOYodfN84N4)
+* [GraphQL: The Documentary](https://youtu.be/783ccP__No8)
+* [Crunching Numbers with AVX and AVX2](https://www.codeproject.com/Articles/874396/Crunching-Numbers-with-AVX-and-AVX)
+* [Counting 1 bits (population count) on large data using AVX-512 or AVX-2](https://stackoverflow.com/questions/50081465/counting-1-bits-population-count-on-large-data-using-avx-512-or-avx-2)
+* [Consistency without Clocks: The Fauna Distributed Transaction Protocol](https://fauna.com/blog/consistency-without-clocks-faunadb-transaction-protocol)
+* [Spanner vs. Calvin: Distributed Consistency at Scale](https://fauna.com/blog/distributed-consistency-at-scale-spanner-vs-calvin)
+* [ZippyDB](https://engineering.fb.com/2021/08/06/core-data/zippydb/)

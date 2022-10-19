@@ -54,3 +54,4 @@ Programming Languages
 * [What is important when optimising for the CPU cache (in C)?](https://softwareengineering.stackexchange.com/questions/125874/what-is-important-when-optimising-for-the-cpu-cache-in-c)
 * [Why are elementwise additions much faster in separate loops than in a combined loop?](https://stackoverflow.com/questions/8547778/why-are-elementwise-additions-much-faster-in-separate-loops-than-in-a-combined-l)
 * [user:Mysticial](https://stackoverflow.com/users/922184/mysticial)
+* [user:Johannes Schaub - litb](https://stackoverflow.com/users/34509/johannes-schaub-litb)

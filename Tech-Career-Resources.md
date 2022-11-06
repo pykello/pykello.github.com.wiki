@@ -4,3 +4,4 @@
     * Motivation & drive
     * Willingness to learn
 * [Great Engineers -> Great Tech Leaders](https://www.youtube.com/watch?v=RtMmxqkPVug)
+* [VP of Twitter: From Manager to Director and Beyond](https://www.youtube.com/watch?v=uWI_JRMwjR8)

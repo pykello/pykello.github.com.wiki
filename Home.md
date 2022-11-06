@@ -11,6 +11,9 @@ Welcome to the pykello.github.com wiki!
  * [The Art of Writing Efficient Programs](https://github.com/pykello/pykello.github.com/wiki/The-Art-of-Writing-Efficient-Programs)
  * [CPU](https://github.com/pykello/pykello.github.com/wiki/CPU)
 
+## Tech Career
+ * [Resources](https://github.com/pykello/pykello.github.com/wiki/Tech-Career-Resources)
+
 ## Resources
 
 ### Twitter

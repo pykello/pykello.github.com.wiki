@@ -1,2 +1,8 @@
 ## Physical Plan
-* [ColumnarToRow](https://github.com/apache/spark/blob/master/sql/core/src/main/scala/org/apache/spark/sql/execution/Columnar.scala)
+* [ColumnarToRowExec](https://github.com/apache/spark/blob/master/sql/core/src/main/scala/org/apache/spark/sql/execution/Columnar.scala)
+* [BroadcastExchangeExec](https://github.com/apache/spark/blob/branch-3.2/sql/core/src/main/scala/org/apache/spark/sql/execution/exchange/BroadcastExchangeExec.scala)
+
+## Optimization Techniques
+ * Dynamic Partition Pruning
+   * [Talk](https://www.youtube.com/watch?v=ME1KCAYO44o)
+ 

@@ -2,18 +2,18 @@
 Welcome to the pykello.github.com wiki!
 
 ## Databases
- * [Consistency Levels](https://github.com/pykello/pykello.github.com/wiki/Consistency-Levels)
- * [Comparing Databases](https://github.com/pykello/pykello.github.com/wiki/Comparing-Databases)
- * [Transactions](https://github.com/pykello/pykello.github.com/wiki/Transactions)
- * [FoundationDB](https://github.com/pykello/pykello.github.com/wiki/FoundationDB)
+ * [Consistency Levels](./Consistency-Levels)
+ * [Comparing Databases](./Comparing-Databases)
+ * [Transactions](./Transactions)
+ * [FoundationDB](./FoundationDB)
  * [Spark Internals](./Spark-Internals)
 
 ## Computer Architecture & Performance
- * [The Art of Writing Efficient Programs](https://github.com/pykello/pykello.github.com/wiki/The-Art-of-Writing-Efficient-Programs)
- * [CPU](https://github.com/pykello/pykello.github.com/wiki/CPU)
+ * [The Art of Writing Efficient Programs](./The-Art-of-Writing-Efficient-Programs)
+ * [CPU](./CPU)
 
 ## Tech Career
- * [Resources](https://github.com/pykello/pykello.github.com/wiki/Tech-Career-Resources)
+ * [Resources](./Tech-Career-Resources)
 
 ## Resources
 

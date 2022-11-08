@@ -6,6 +6,7 @@ Welcome to the pykello.github.com wiki!
  * [Comparing Databases](https://github.com/pykello/pykello.github.com/wiki/Comparing-Databases)
  * [Transactions](https://github.com/pykello/pykello.github.com/wiki/Transactions)
  * [FoundationDB](https://github.com/pykello/pykello.github.com/wiki/FoundationDB)
+ * [Spark Internals](https://github.com/pykello/pykello.github.com/wiki/Spark-Internals)
 
 ## Computer Architecture & Performance
  * [The Art of Writing Efficient Programs](https://github.com/pykello/pykello.github.com/wiki/The-Art-of-Writing-Efficient-Programs)

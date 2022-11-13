@@ -14,6 +14,7 @@ Welcome to the pykello.github.com wiki!
 
 ## Tech Career
  * [Resources](./Tech-Career-Resources)
+ * [The Manager's Path](./The-Manager's-Path)
 
 ## Resources
 

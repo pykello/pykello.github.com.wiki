@@ -15,3 +15,12 @@ Standards:
 
 Major new technical skill: Project Management
 
+The worst scheduling mistake is to allow yourself to be pulled into random meetings.
+
+Main roles of a tech lead:
+ * System architect and business analyst
+ * Project planner
+   * Break down project into rough deliverables
+   * One part of challenge: Get as much parallel work done as possible
+ * Software developer & team leader
+

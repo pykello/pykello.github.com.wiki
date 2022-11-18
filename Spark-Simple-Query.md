@@ -30,3 +30,49 @@ df.debugCodegen
 ```
 
 Generated Code: https://gist.github.com/pykello/0b7c3517f33569c0f4ec53dc82ceb2bf
+
+
+#### RDD
+
+```scala
+scala> df.rdd
+res2: org.apache.spark.rdd.RDD[org.apache.spark.sql.Row] = MapPartitionsRDD[11] at rdd at <console>:27
+
+scala> df.rdd.toDebugString
+res3: String =
+(1) MapPartitionsRDD[11] at rdd at <console>:27 []
+ |  SQLExecutionRDD[10] at rdd at <console>:27 []
+ |  MapPartitionsRDD[9] at rdd at <console>:27 []
+ |  MapPartitionsRDD[8] at rdd at <console>:27 []
+ |  MapPartitionsRDD[7] at rdd at <console>:27 []
+ |  FileScanRDD[6] at rdd at <console>:27 []
+```
+
+```scala
+abstract class RDD[T: ClassTag] {
+   def compute(split: Partition, context: TaskContext): Iterator[T]
+   protected def getPartitions: Array[Partition]
+   protected def getDependencies: Seq[Dependency[_]] = deps
+   protected def getPreferredLocations(split: Partition): Seq[String] = Nil
+   @transient val partitioner: Option[Partitioner] = None
+}
+```
+
+```scala
+scala> df.rdd.partitions(0)
+res7: org.apache.spark.Partition = FilePartition(0,[Lorg.apache.spark.sql.execution.datasources.PartitionedFile;@17589cd9)
+
+scala> df.rdd.preferredLocations(df.rdd.partitions(0))
+res8: Seq[String] = List()
+
+scala> df.rdd.dependencies
+res9: Seq[org.apache.spark.Dependency[_]] = List(org.apache.spark.OneToOneDependency@479693cc)
+
+scala> df.rdd.dependencies(0).rdd
+res11: org.apache.spark.rdd.RDD[_] = SQLExecutionRDD[10] at rdd at <console>:27
+
+scala> df.rdd.dependencies(0).rdd.dependencies(0).rdd
+res13: org.apache.spark.rdd.RDD[_] = MapPartitionsRDD[9] at rdd at <console>:27
+
+```
+

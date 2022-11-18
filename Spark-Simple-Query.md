@@ -164,3 +164,26 @@ scala> df.rdd.dependencies(0).rdd.dependencies(0).rdd.dependencies(0).rdd.depend
     }
   }
 ```
+
+#### DataSet
+
+```scala
+class QueryExecution ... {
+...
+  lazy val toRdd: RDD[InternalRow] = new SQLExecutionRDD(
+    executedPlan.execute(), sparkSession.sessionState.conf)
+}
+
+...
+class DataSet[] {
+...
+  lazy val rdd: RDD[T] = {
+    val objectType = exprEnc.deserializer.dataType
+    rddQueryExecution.toRdd.mapPartitions { rows =>
+      rows.map(_.get(0, objectType).asInstanceOf[T])
+    }
+  }
+...
+}
+```
+

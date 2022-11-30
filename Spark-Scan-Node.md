@@ -3,6 +3,8 @@ Accessing:
 ```scala
 scala> import org.apache.spark.sql.execution._
 
+scala> spark.sql("create table t1(a int) using parquet;")
+
 scala> val df = spark.sql("select count(*) from t1")
 
 scala> df.queryExecution.sparkPlan

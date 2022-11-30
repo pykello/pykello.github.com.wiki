@@ -21,4 +21,6 @@ scala> val scanExec = scan.asInstanceOf[FileSourceScanExec]
 scala> val analyzedScan = df.queryExecution.analyzed.children(0).children(0).asInstanceOf[datasources.LogicalRelation]
 
 scala> val relation = analyzedScan.relation.asInstanceOf[datasources.HadoopFsRelation]
+
+scala> val fileFormat = relation.fileFormat.asInstanceOf[datasources.parquet.ParquetFileFormat]
 ```

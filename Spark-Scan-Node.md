@@ -17,4 +17,8 @@ scala> scan.getClass
 res16: Class[_ <: org.apache.spark.sql.execution.SparkPlan] = class org.apache.spark.sql.execution.FileSourceScanExec
 
 scala> val scanExec = scan.asInstanceOf[FileSourceScanExec]
+
+scala> val analyzedScan = df.queryExecution.analyzed.children(0).children(0).asInstanceOf[datasources.LogicalRelation]
+
+scala> val relation = analyzedScan.relation.asInstanceOf[datasources.HadoopFsRelation]
 ```

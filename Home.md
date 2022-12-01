@@ -11,6 +11,7 @@ Welcome to the pykello.github.com wiki!
 ## Computer Architecture & Performance
  * [The Art of Writing Efficient Programs](./The-Art-of-Writing-Efficient-Programs)
  * [CPU](./CPU)
+ * [Latency Numbers](https://www.7-cpu.com/cpu/Haswell.html)
 
 ## Tech Career
  * [Resources](./Tech-Career-Resources)

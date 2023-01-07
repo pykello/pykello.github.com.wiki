@@ -7,6 +7,7 @@ Welcome to the pykello.github.com wiki!
  * [Transactions](./Transactions)
  * [FoundationDB](./FoundationDB)
  * [Spark Internals](./Spark-Internals)
+ * [Vectorization](./Vectorization)
 
 ## Computer Architecture & Performance
  * [The Art of Writing Efficient Programs](./The-Art-of-Writing-Efficient-Programs)

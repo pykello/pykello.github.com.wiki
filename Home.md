@@ -69,3 +69,6 @@ Programming Languages
 ## Courses
 * [Parallel Computer Architecture and Programming](http://15418.courses.cs.cmu.edu/spring2016/lectures)
 * [Advanced Database Systems](https://15721.courses.cs.cmu.edu/spring2023/schedule.html)
+* [MIT Signals and Systems](https://www.youtube.com/playlist?list=PL41692B571DD0AF9B)
+* [Blockchain lectures by Tim Roughgarden](https://www.youtube.com/playlist?list=PLEGCF-WLh2RLOHv_xUGLqRts_9JxrckiA)
+* [Some links](https://madgrapher.com/bookmarks)

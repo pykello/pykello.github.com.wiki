@@ -72,3 +72,4 @@ Programming Languages
 * [MIT Signals and Systems](https://www.youtube.com/playlist?list=PL41692B571DD0AF9B)
 * [Blockchain lectures by Tim Roughgarden](https://www.youtube.com/playlist?list=PLEGCF-WLh2RLOHv_xUGLqRts_9JxrckiA)
 * [Some links](https://madgrapher.com/bookmarks)
+* [Principles of Concurrency and Parallelism](https://www.cs.purdue.edu/homes/suresh/353-Spring2022/)

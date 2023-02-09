@@ -73,3 +73,4 @@ Programming Languages
 * [Blockchain lectures by Tim Roughgarden](https://www.youtube.com/playlist?list=PLEGCF-WLh2RLOHv_xUGLqRts_9JxrckiA)
 * [Some links](https://madgrapher.com/bookmarks)
 * [Principles of Concurrency and Parallelism](https://www.cs.purdue.edu/homes/suresh/353-Spring2022/)
+* [Computer Architecture and Engineering](https://inst.eecs.berkeley.edu/~cs152/sp20/)

@@ -38,6 +38,7 @@ Performance:
 * Understanding Software Dynamics (Reading)
 * Systems Performance
 * Write Great Code, Volume 1
+* [Algorithms for Modern Hardware](https://en.algorithmica.org/hpc/)
 
 Software Engineering:
 * The missing readme
@@ -64,3 +65,7 @@ Programming Languages
 * [user:Mysticial](https://stackoverflow.com/users/922184/mysticial)
 * [user:Johannes Schaub - litb](https://stackoverflow.com/users/34509/johannes-schaub-litb)
 * [user:Peter Cordes](https://stackoverflow.com/users/224132/peter-cordes)
+
+## Courses
+* [Parallel Computer Architecture and Programming](http://15418.courses.cs.cmu.edu/spring2016/lectures)
+* [Advanced Database Systems](https://15721.courses.cs.cmu.edu/spring2023/schedule.html)

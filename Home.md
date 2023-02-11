@@ -75,3 +75,6 @@ Programming Languages
 * [Principles of Concurrency and Parallelism](https://www.cs.purdue.edu/homes/suresh/353-Spring2022/)
 * [Computer Architecture and Engineering](https://inst.eecs.berkeley.edu/~cs152/sp20/)
 * [Design of Parallel and High-Performance Computing](https://spcl.inf.ethz.ch/Teaching/2015-dphpc/)
+
+## Blogs
+* [Database Architects](https://databasearchitects.blogspot.com/)

@@ -68,6 +68,7 @@ Programming Languages
 
 ## Courses
 * [Parallel Computer Architecture and Programming](http://15418.courses.cs.cmu.edu/spring2016/lectures)
+ 
 * [Advanced Database Systems](https://15721.courses.cs.cmu.edu/spring2023/schedule.html)
 * [MIT Signals and Systems](https://www.youtube.com/playlist?list=PL41692B571DD0AF9B)
 * [Blockchain lectures by Tim Roughgarden](https://www.youtube.com/playlist?list=PLEGCF-WLh2RLOHv_xUGLqRts_9JxrckiA)
@@ -75,6 +76,7 @@ Programming Languages
 * [Principles of Concurrency and Parallelism](https://www.cs.purdue.edu/homes/suresh/353-Spring2022/)
 * [Computer Architecture and Engineering](https://inst.eecs.berkeley.edu/~cs152/sp20/)
 * [Design of Parallel and High-Performance Computing](https://spcl.inf.ethz.ch/Teaching/2015-dphpc/)
+* [Introduction to Parallel Computation](https://cseweb.ucsd.edu/classes/fa13/cse160-a/)
 
 ## Blogs
 * [Database Architects](https://databasearchitects.blogspot.com/)

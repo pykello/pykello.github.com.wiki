@@ -53,6 +53,8 @@ Internals
 Programming Languages
 * [OCaml Programming: Correct + Efficient + Beautiful](https://cs3110.github.io/textbook/cover.html)
 
+Parallel Computing
+* The Art of Concurrency: A Thread Monkey's Guide
 
 ### Tutorials
 * [A minimal distributed key-value database with Hashicorp's Raft library](https://notes.eatonphil.com/minimal-key-value-store-with-hashicorp-raft.html)

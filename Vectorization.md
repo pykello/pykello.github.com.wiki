@@ -3,4 +3,6 @@
   * [q6](https://github.com/TimoKersten/db-engine-paradigms/blob/master/src/benchmarks/tpch/queries/q6.cpp)
 * [Hyperscan](https://www.usenix.org/system/files/nsdi19-wang-xiang.pdf)
 * [Branchfree.org](https://branchfree.org/)
-
+* [Intel Publishes Blazing Fast AVX-512 Sorting Library, Numpy Switching To It For 10~17x Faster Sorts](https://www.phoronix.com/news/Intel-AVX-512-Quicksort-Numpy)
+  * [Pull Request](https://github.com/numpy/numpy/pull/22315)
+  * [x86-simd-sort](https://github.com/intel/x86-simd-sort)

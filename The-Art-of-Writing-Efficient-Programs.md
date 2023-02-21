@@ -1,3 +1,6 @@
+# Examples from elesewhere
+## Branch misprediction
+* [Heapsort in Rust: 1.5x](https://github.com/rust-lang/rust/pull/107894)
 # Chapter 2, Performance Measurements
 ## Tools
 * perf profiler

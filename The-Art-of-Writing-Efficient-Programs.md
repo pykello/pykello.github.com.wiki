@@ -1,6 +1,8 @@
 # Examples from elesewhere
 ## Branch misprediction
 * [Heapsort in Rust: 1.5x](https://github.com/rust-lang/rust/pull/107894)
+* [Branchless utf-8 decoder](https://nullprogram.com/blog/2017/10/06/)
+
 # Chapter 2, Performance Measurements
 ## Tools
 * perf profiler

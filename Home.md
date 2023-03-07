@@ -80,6 +80,8 @@ Parallel Computing
 * [Introduction to Parallel Computation](https://cseweb.ucsd.edu/classes/fa13/cse160-a/)
 * [Theory Of Parallel Systems](https://ocw.mit.edu/courses/6-895-theory-of-parallel-systems-sma-5509-fall-2003/)
 * [Programming language design](https://d3s.mff.cuni.cz/teaching/nprg075/)
+* [Performance Evaluation](https://d3s.mff.cuni.cz/teaching/nswi131/lectures/)
+* [Practical Dynamic Compilation](https://d3s.mff.cuni.cz/teaching/nswi176/)
 
 ## Blogs
 * [Database Architects](https://databasearchitects.blogspot.com/)

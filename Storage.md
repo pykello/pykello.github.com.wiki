@@ -20,6 +20,7 @@ sudo rm virtblock.img
 ## Setting up drbd
 
 [Link](https://www.tecmint.com/setup-drbd-storage-replication-on-centos-7/)
+[Link ubuntu](https://unixcop.com/drbd-on-ubuntu/)
 
 ```
 sudo apt install drbd-utils

@@ -19,6 +19,27 @@ sudo rm virtblock.img
 
 ## Setting up drbd
 
+[Link](https://www.tecmint.com/setup-drbd-storage-replication-on-centos-7/)
+
 ```
 sudo apt install drbd-utils
+```
+
+Backup the original config file:
+
+```
+sudo mv /etc/drbd.d/global_common.conf /etc/drbd.d/global_common.conf.orig
+```
+
+add the following to global_common.conf:
+
+```
+global {
+ usage-count  yes;
+}
+common {
+ net {
+  protocol C;
+ }
+}
 ```

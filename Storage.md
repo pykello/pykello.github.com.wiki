@@ -43,3 +43,23 @@ common {
  }
 }
 ```
+
+Edit `/etc/drbd.d/test.res` and add resource:
+
+```
+resource test {
+        on vm13zsdd {
+ 		device /dev/drbd0;
+       		disk /dev/loop3;
+        		meta-disk internal;	
+                	address fdc2:e928:ef3b:e88f:::7789;
+        }
+        on vm4ma2g0  {
+		device /dev/drbd0;
+        	disk /dev/loop3;
+        		meta-disk internal;
+                	address fd8f:2929:8b90:9df8:::7789;
+        }
+}
+}
+```

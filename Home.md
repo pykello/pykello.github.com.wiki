@@ -61,12 +61,17 @@ Parallel Computing
 * [A distributed key value store in under 1000 lines](https://github.com/geohot/minikeyvalue)
 
 ## StackOverflow
+### Perf
 * [What is important when optimising for the CPU cache (in C)?](https://softwareengineering.stackexchange.com/questions/125874/what-is-important-when-optimising-for-the-cpu-cache-in-c)
 * [Why are elementwise additions much faster in separate loops than in a combined loop?](https://stackoverflow.com/questions/8547778/why-are-elementwise-additions-much-faster-in-separate-loops-than-in-a-combined-l)
 * [[Why is processing a sorted array faster than processing an unsorted array?](https://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-processing-an-unsorted-array)](https://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-processing-an-unsorted-array)
 * [user:Mysticial](https://stackoverflow.com/users/922184/mysticial)
 * [user:Johannes Schaub - litb](https://stackoverflow.com/users/34509/johannes-schaub-litb)
 * [user:Peter Cordes](https://stackoverflow.com/users/224132/peter-cordes)
+### Storage
+* [user:Anon](https://stackoverflow.com/users/2732969/anon)
+* [user:Mike Andrews](https://stackoverflow.com/users/300290/mike-andrews)
+
 
 ## Courses
 * [Parallel Computer Architecture and Programming](http://15418.courses.cs.cmu.edu/spring2016/lectures)

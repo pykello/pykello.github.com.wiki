@@ -7,3 +7,15 @@
 
 ## Other
 * [pykello/Storage Tutorials](https://gist.github.com/pykello/c6eddd2d079af34b1f3b449a0cf2112d)
+
+## Commands
+
+### ls
+* Get **allocated** space: `ls --size -1 ...`
+* Get index number of each file: `ls --inode ...`
+* Get filename, allocated blocks, and file size: `ls -ls metadata2.bin | awk '{ printf("%s\t%s\t%s\n", $10, $1, $6) }'`
+
+## blockdev
+* Get physical block size: `blockdev --getpbsz /dev/nvme0n`
+* Get logical size: `blockdev --getbsz /dev/nvme0n1`
+

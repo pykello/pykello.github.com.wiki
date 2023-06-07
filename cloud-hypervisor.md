@@ -18,3 +18,5 @@ And that is called from
 * `Vmm::vm_boot` at `vmm/src/lib.rs:636`, which creates a new Vm.
 * After Vm is created, `vm.boot` is called.
 
+
+After `DeviceManager::create_devices` finish, `DeviceManager::add_pci_devices` is called. Which calls `add_virtio_pci_device`, which assigns `pci_segment_id` (=0) and `pci_device_bdf` (=8). BDF means bus device function, and is formatted as BB:DD.F.

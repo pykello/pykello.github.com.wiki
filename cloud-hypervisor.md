@@ -19,5 +19,5 @@ And that is called from
 * After Vm is created, `vm.boot` is called.
 
 
-After `DeviceManager::create_devices` finish, `DeviceManager::add_pci_devices` is called. Which calls `add_virtio_pci_device`, which assigns `pci_segment_id` (=0) and `pci_device_bdf` (=8). BDF means bus device function, and is formatted as BB:DD.F. So 8 means 00:01.0, and second virtio device will be at 00:02.0.
+After `DeviceManager::create_devices` finish, `DeviceManager::add_pci_devices` is called. Which calls `add_virtio_pci_device`, which assigns `pci_segment_id` (=0) and `pci_device_bdf` (=8). BDF means bus device function, and is formatted as BB:DD.F. So 8 means 00:01.0, and second virtio device will be at 00:02.0 which means pci_device_bdf=16.
 

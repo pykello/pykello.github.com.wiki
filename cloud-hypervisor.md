@@ -51,6 +51,12 @@ Linux kernel in `virtblk_update_capacity` already knows the name of vblk (`vblk-
 Name assignment happens here: [virtblk_probe](https://github.com/torvalds/linux/blob/5f63595ebd82f56a2dd36ca013dd7f5ff2e2416a/drivers/block/virtio_blk.c#L1404) Using a call to [virtblk_name_format](https://github.com/torvalds/linux/blob/5f63595ebd82f56a2dd36ca013dd7f5ff2e2416a/drivers/block/virtio_blk.c#L1141).
 
 
+virtblk_probe is called by [virtio_dev_probe](https://github.com/torvalds/linux/blob/5f63595ebd82f56a2dd36ca013dd7f5ff2e2416a/drivers/virtio/virtio.c#L237) via [drv->probe](https://github.com/torvalds/linux/blob/5f63595ebd82f56a2dd36ca013dd7f5ff2e2416a/drivers/virtio/virtio.c#L305).
+
+The kernel will call [virtio_dev_match](https://github.com/torvalds/linux/blob/5f63595ebd82f56a2dd36ca013dd7f5ff2e2416a/drivers/virtio/virtio.c#L85) to determine if a device is a virtio device, and if yes, it will call virtio_dev_probe for it.
+
+This is registered to kernel using [register_virtio_driver](https://github.com/torvalds/linux/blob/5f63595ebd82f56a2dd36ca013dd7f5ff2e2416a/drivers/virtio/virtio.c#L343), which registers a bus type.
+
 
 
 

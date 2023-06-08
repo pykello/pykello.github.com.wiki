@@ -43,3 +43,14 @@ Starting version 249.11-0ubuntu3.9
 
 
 ```
+
+Rust-vmm assumes block device name is 'vda': [test_run_reference_vmm.py#L366](https://github.com/rust-vmm/vmm-reference/blob/89e4c8ba56b553eeefe53ab318a67b870a8b8e41/tests/test_run_reference_vmm.py#L366)
+
+Linux kernel in `virtblk_update_capacity` already knows the name of vblk (`vblk->disk->disk_name`): [virtblk_update_capacity](https://github.com/torvalds/linux/blob/5f63595ebd82f56a2dd36ca013dd7f5ff2e2416a/drivers/block/virtio_blk.c#L1009)
+
+Name assignment happens here: [virtblk_probe](https://github.com/torvalds/linux/blob/5f63595ebd82f56a2dd36ca013dd7f5ff2e2416a/drivers/block/virtio_blk.c#L1404) Using a call to [virtblk_name_format](https://github.com/torvalds/linux/blob/5f63595ebd82f56a2dd36ca013dd7f5ff2e2416a/drivers/block/virtio_blk.c#L1141).
+
+
+
+
+

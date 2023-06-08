@@ -82,6 +82,24 @@ In lsblk -O -J, its subsystem is: "subsystems": "block:xen"
 
 ```
 
-I Linux code: `#define XENVBD_MAJOR		202	/* Xen virtual block device */`
+I Linux code:
+
+```
+#define XENVBD_MAJOR		202	/* Xen virtual block device */`
+#define PARTS_PER_DISK		16
+
+...
+static int xen_translate_vdev(int vdevice, int *minor, unsigned int *offset)
+{
+...
+		case XENVBD_MAJOR:
+			*offset = *minor / PARTS_PER_DISK;
+...
+}
+
+...
+
+
+```
 
 

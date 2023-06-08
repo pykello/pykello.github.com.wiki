@@ -63,3 +63,22 @@ In create wizard I chose /dev/sdi mapping, it created /dev/xvdi mapping.
 
 In lsblk -O -J, its subsystem is: "subsystems": "block:xen"
 
+
+```
+         "path": "/dev/xvdb",
+         "maj:min": "202:16",
+
+         "path": "/dev/xvdc",
+         "maj:min": "202:32",
+
+         "path": "/dev/xvdd",
+         "maj:min": "202:48",
+
+         "path": "/dev/xvde",
+         "maj:min": "202:64",
+
+         "path": "/dev/xvdz",
+         "maj:min": "202:6400",
+
+```
+

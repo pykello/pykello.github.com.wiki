@@ -1,6 +1,7 @@
 Assume we started cloud-hypervisor with `--disk path=jammy.raw`
 
 * `DeviceManager::make_virtio_block_device(self, disk_cfg)`
+  * [link to code](https://github.com/cloud-hypervisor/cloud-hypervisor/blob/f485922b78717b4f9eded676f685335f1680c8d2/vmm/src/device_manager.rs#L2148)
   * `disk_cfg` = `{path: jammy.raw, id: None, vhost_user: false, iommu: false, direct: false, ...}`
   * id is auto-assigned with `_disk0`
   * snapshot (result of `snapshot_from_id`) is None

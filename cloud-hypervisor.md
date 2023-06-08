@@ -57,6 +57,6 @@ The kernel will call [virtio_dev_match](https://github.com/torvalds/linux/blob/5
 
 This is registered to kernel using [register_virtio_driver](https://github.com/torvalds/linux/blob/5f63595ebd82f56a2dd36ca013dd7f5ff2e2416a/drivers/virtio/virtio.c#L343), which registers a bus type.
 
-When I created an EC2 Ubuntu instance, device names where /dev/xvda, /dev/xvdb, ... These XenLinux virtual block devices and are assigned in [xlvbd_alloc_gendisk](https://github.com/torvalds/linux/blob/5f63595ebd82f56a2dd36ca013dd7f5ff2e2416a/drivers/block/xen-blkfront.c#L1146)
+When I created an EC2 Ubuntu instance, device names where /dev/xvda, /dev/xvdb, ... These XenLinux virtual block devices and are assigned in [xlvbd_alloc_gendisk](https://github.com/torvalds/linux/blob/5f63595ebd82f56a2dd36ca013dd7f5ff2e2416a/drivers/block/xen-blkfront.c#L1146). But in EC2 console it shows /dev/sdb!
 
 

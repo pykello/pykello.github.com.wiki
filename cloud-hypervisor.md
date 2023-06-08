@@ -61,3 +61,5 @@ When I created an EC2 Ubuntu instance, device names where /dev/xvda, /dev/xvdb, 
 
 In create wizard I chose /dev/sdi mapping, it created /dev/xvdi mapping.
 
+In lsblk -O -J, its subsystem is: "subsystems": "block:xen"
+

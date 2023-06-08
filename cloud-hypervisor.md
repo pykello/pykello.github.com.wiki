@@ -82,3 +82,6 @@ In lsblk -O -J, its subsystem is: "subsystems": "block:xen"
 
 ```
 
+I Linux code: `#define XENVBD_MAJOR		202	/* Xen virtual block device */`
+
+

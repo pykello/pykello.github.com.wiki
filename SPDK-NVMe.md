@@ -15,3 +15,9 @@
   * Drivers
     * UIO only supports PA mode
     * VFIO can use IOMMU
+
+* [Running SPDK as non-privileged user](https://spdk.io/doc/system_configuration.html)
+  * `nvme list -v` to list addresses
+  * `lspci -n` to list vendor:device numbers
+  * `readlink "/sys/bus/pci/devices/0000:00:04.0/iommu_group"` to check if IOMMU group assigned
+  *‌ After a VFIO IOMMU group is assigned, we can spdk access using `chown spdk /dev/vfio/5`

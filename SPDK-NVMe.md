@@ -21,3 +21,5 @@
   * `lspci -n` to list vendor:device numbers
   * `readlink "/sys/bus/pci/devices/0000:00:04.0/iommu_group"` to check if IOMMU group assigned
   * After a VFIO IOMMU group is assigned, we can spdk access using `chown spdk /dev/vfio/5`
+  * To enable iommu, add `intel_iommu=on` or `amd_iommu=on` to kernel parameters.
+    * Verify by `cat /proc/cmdline` or `dmesg | grep -e DMAR -e IOMMU` or `ls /sys/kernel/iommu_groups/`

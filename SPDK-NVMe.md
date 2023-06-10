@@ -12,3 +12,6 @@
     * Physical memory layout is not followed
     * Uses IOMMU to remap physical memory
     * Does not require privileges
+  * Drivers
+    * UIO only supports PA mode
+    * VFIO can use IOMMU

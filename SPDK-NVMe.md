@@ -23,3 +23,4 @@
   * After a VFIO IOMMU group is assigned, we can spdk access using `chown spdk /dev/vfio/5`
   * To enable iommu, add `intel_iommu=on` or `amd_iommu=on` to kernel parameters.
     * Verify by `cat /proc/cmdline` or `dmesg | grep -e DMAR -e IOMMU` or `ls /sys/kernel/iommu_groups/`
+  * To bind a PCIe device to vfio driver: `PCI_ALLOWED="0000:01:00.0" DRIVER_OVERRIDE=vfio-pci scripts/setup.sh`

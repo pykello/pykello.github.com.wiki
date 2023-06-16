@@ -116,3 +116,6 @@ Serial number has length restriction of 20.
 
 In qemu: https://github.com/qemu/qemu/blob/7efd65423ab22e6f5890ca08ae40c84d6660242f/hw/block/virtio-blk.c#L1057
 In spdk: https://github.com/spdk/spdk/blob/1334e3e40700b9f9f9c9d357bc748a33fb08797a/lib/vhost/vhost_blk.c#L625
+In cloud-hypervisor: 
+* https://github.com/cloud-hypervisor/cloud-hypervisor/blob/95626ae56459f65aebd0029bb8e99dfd285575e5/block_util/src/lib.rs#L174
+* https://github.com/cloud-hypervisor/cloud-hypervisor/blob/95626ae56459f65aebd0029bb8e99dfd285575e5/block_util/src/lib.rs#L77

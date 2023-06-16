@@ -119,3 +119,9 @@ In spdk: https://github.com/spdk/spdk/blob/1334e3e40700b9f9f9c9d357bc748a33fb087
 In cloud-hypervisor: 
 * https://github.com/cloud-hypervisor/cloud-hypervisor/blob/95626ae56459f65aebd0029bb8e99dfd285575e5/block_util/src/lib.rs#L174
 * https://github.com/cloud-hypervisor/cloud-hypervisor/blob/95626ae56459f65aebd0029bb8e99dfd285575e5/block_util/src/lib.rs#L77
+
+Stacktrace:
+* block_util::build_disk_image_id
+* virtio_devices::block::{impl#6}::activate
+* virtio_devices::transport::pci_device::VirtioPciDeviceActivator::activate
+* vmm::vm::Vm::activate_virtio_devices

@@ -104,10 +104,12 @@ static int xen_translate_vdev(int vdevice, int *minor, unsigned int *offset)
 ```
 
 ## Disk Id
-In Linux Kernel: [virtblk_get_id](https://github.com/torvalds/linux/blob/5f63595ebd82f56a2dd36ca013dd7f5ff2e2416a/drivers/block/virtio_blk.c#LL900C55-L900C61)
+In Linux Kernel: [virtblk_get_id](https://github.com/torvalds/linux/blob/5f63595ebd82f56a2dd36ca013dd7f5ff2e2416a/drivers/block/virtio_blk.c#LL900C55-L900C61), which is called by `serial_show`.
+
+`serial_show` is exposed using [DEVICE_ATTR_RO](https://github.com/torvalds/linux/blob/62d8779610bb7a7b8f9c7ab8bf317193ebe76d93/Documentation/dev-tools/checkpatch.rst#L377)(serial).
+
+Serial number has length restriction of 20.
 
 ```
 #define VIRTIO_BLK_ID_BYTES	20	/* ID string length */
 ```
-
-`serial_show` is exposed using [DEVICE_ATTR_RO](https://github.com/torvalds/linux/blob/62d8779610bb7a7b8f9c7ab8bf317193ebe76d93/Documentation/dev-tools/checkpatch.rst#L377)(serial).

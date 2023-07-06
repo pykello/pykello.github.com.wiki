@@ -71,7 +71,8 @@ Parallel Computing
 ### Storage
 * [user:Anon](https://stackoverflow.com/users/2732969/anon)
 * [user:Mike Andrews](https://stackoverflow.com/users/300290/mike-andrews)
-
+### Security & Cryptography
+* [user:Maarten Bodewes](https://crypto.stackexchange.com/users/1172/maarten-bodewes-on-strike)
 
 ## Courses
 * [Parallel Computer Architecture and Programming](http://15418.courses.cs.cmu.edu/spring2016/lectures)

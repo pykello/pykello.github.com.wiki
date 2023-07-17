@@ -75,7 +75,7 @@ sudo $SPDK/build/bin/vhost --config spdk_conf.json -S /var/tmp
 
 In a different window, bind vhost socket
 ```
-$SPDK/scripts/rpc.py vhost_create_blk_controller vhost.1 crypt0
+sudo $SPDK/scripts/rpc.py vhost_create_blk_controller vhost.1 crypt0
 ```
 
 #### 3. Run qemu

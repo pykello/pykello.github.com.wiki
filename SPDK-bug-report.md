@@ -34,6 +34,8 @@ io_submit(0x7f93de869000, 1,
 Write the bdev config that we'll using in spdk_dd and vhost target:
 
 ```
+HUGEMEM=5120 $SPDK/scripts/setup.sh
+
 echo '{"subsystems":[{"subsystem":"accel","config":[{"method":"accel_crypto_key_create","params":{"name":"super_key","cipher":"AES_XTS","key":"70504b972ef8281e2bda917f70b8884b9e04c76528690d40d18d71c55292b15c","key2":"6acbfc7fe2683c20d6b2abddfcc53272b10b1fa6e2722327f7d68863c4ad38df"}}]},{"subsystem":"bdev","config":[{"method":"bdev_aio_create","params":{"name":"aio0","block_size":512,"filename":"spdk-encrypted-image","readonly":false}},{"method":"bdev_crypto_create","params":{"base_bdev_name":"aio0","name":"crypt0","key_name":"super_key"}}]}]}' \
 > spdk_conf.json
 ```
@@ -68,7 +70,6 @@ sudo $SPDK/build/bin/spdk_dd --config spdk_conf.json --if jammy.raw --ob crypt0
 
 #### 2. Start vhost
 ```
-HUGEMEM=5120 $SPDK/scripts/setup.sh
 sudo $SPDK/build/bin/vhost --config spdk_conf.json -S /var/tmp
 ```
 

@@ -63,6 +63,41 @@ truncate -s 5G jammy.raw
 # Encrypt image using spdk_dd
 rm -rf spdk-encrypted-image && touch spdk-encrypted-image
 truncate -s 5G spdk-encrypted-image
-$SPDK_BIN/spdk_dd --config spdk_conf.json --if jammy.raw --ob crypt0
+$SPDK/build/bin/spdk_dd --config spdk_conf.json --if jammy.raw --ob crypt0
 ```
 
+#### 2. Start vhost
+```
+HUGEMEM=5120 $SPDK/scripts/setup.sh
+$SPDK/build/bin/vhost --config spdk_conf.json -S /var/tmp
+```
+
+In a different window, bind vhost socket
+```
+$SPDK/scripts/rpc.py vhost_create_blk_controller vhost.1 crypt0
+```
+
+#### 3. Run qemu
+```
+sudo qemu-system-x86_64 \
+   --enable-kvm -cpu host -smp 2 -m 4G \
+   -object memory-backend-file,id=mem0,size=4G,mem-path=/dev/hugepages,share=on -numa node,memdev=mem0 \
+   -chardev socket,id=spdk_vhost_blk0,path=/var/tmp/vhost.1,reconnect=1 \
+   -device vhost-user-blk-pci,chardev=spdk_vhost_blk0,num-queues=4,bootindex=0 \
+   -drive file=/tmp/ubuntu-cloudinit.img,format=raw \
+   -nographic
+```
+
+Login with:
+
+* User: cloud
+* Password: cloud123
+
+Inside the VM run:
+
+```
+dd if=/dev/random of=1.txt bs=512 count=1000000
+sync 1.txt
+```
+
+The sync call hangs.

@@ -26,6 +26,7 @@ io_submit(0x7f93de869000, 1,
 ```
 * If I use an aio directly (without crypto vbdev), it works fine.
 * If instead of vhost, I connect to the crypto vbdev using nbd & run the `dd` and `sync` command, it also works fine.
+* I tried this on 2 different machines (local laptop, and a hetzner server). It always reproduced.
 
 ### Steps to reproduce using qemu
 

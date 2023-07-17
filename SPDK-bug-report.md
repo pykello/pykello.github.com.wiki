@@ -13,6 +13,7 @@ sync 1.txt
 ```
 
 **Notes**:
+* I used the `v23.05` spdk tag, with configure options: `--with-vbdev-compress --with-crypto --with-vhost`.
 * Note that most of the reads & writes to the crypto vbdev succeeds, otherwise the VM wouldn't have booted. Problem is that we see occasional unexpected failures which makes the device unusable.
 * If I attach strace to vhost target, I see `io_submit` call failures like. SPDK seems to repeat the request without success:
 ```

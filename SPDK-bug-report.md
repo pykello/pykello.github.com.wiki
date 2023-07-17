@@ -13,6 +13,7 @@ sync 1.txt
 ```
 
 **Notes**:
+* Note that most of the reads & writes to the crypto vbdev succeeds, otherwise the VM wouldn't have booted. Problem is that we see occasional unexpected failures which makes the device unusable.
 * If I attach strace to vhost target, I see `io_submit` call failures like:
 ```
 io_submit(0x7f93de869000, 1, 

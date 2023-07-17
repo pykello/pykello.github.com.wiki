@@ -30,6 +30,10 @@ io_submit(0x7f93de869000, 1,
 * I tried this on 2 different machines (local laptop, and a hetzner server). It always reproduced.
 
 ### Steps to reproduce using qemu
+#### Requirements
+```
+sudo apt install mtools qemu-system-x86
+```
 
 #### 0. SPDK config
 

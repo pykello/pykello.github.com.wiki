@@ -63,13 +63,13 @@ truncate -s 5G jammy.raw
 # Encrypt image using spdk_dd
 rm -rf spdk-encrypted-image && touch spdk-encrypted-image
 truncate -s 5G spdk-encrypted-image
-$SPDK/build/bin/spdk_dd --config spdk_conf.json --if jammy.raw --ob crypt0
+sudo $SPDK/build/bin/spdk_dd --config spdk_conf.json --if jammy.raw --ob crypt0
 ```
 
 #### 2. Start vhost
 ```
 HUGEMEM=5120 $SPDK/scripts/setup.sh
-$SPDK/build/bin/vhost --config spdk_conf.json -S /var/tmp
+sudo $SPDK/build/bin/vhost --config spdk_conf.json -S /var/tmp
 ```
 
 In a different window, bind vhost socket

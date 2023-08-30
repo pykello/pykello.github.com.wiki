@@ -1,0 +1,1 @@
+* [Expected second moment for random points on a circle](https://mathoverflow.net/questions/52493/expected-second-moment-for-random-points-on-a-circle)

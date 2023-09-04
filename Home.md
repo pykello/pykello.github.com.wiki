@@ -14,6 +14,9 @@ Welcome to the pykello.github.com wiki!
  * [CPU](./CPU)
  * [Latency Numbers](https://www.7-cpu.com/cpu/Haswell.html)
 
+## Papers
+ * [ SEDA: An architecture for well-conditioned scalable internet services ](https://muratbuffalo.blogspot.com/2011/02/seda-architecture-for-well-conditioned.html)
+
 ## Tech Career
  * [Resources](./Tech-Career-Resources)
  * [The Manager's Path](./The-Manager's-Path)

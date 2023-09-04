@@ -94,3 +94,4 @@ Parallel Computing
 
 ## Blogs
 * [Database Architects](https://databasearchitects.blogspot.com/)
+* [Algo.is](https://wiki.algo.is/)

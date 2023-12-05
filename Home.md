@@ -99,3 +99,4 @@ Parallel Computing
 * [Micah Lerner](https://www.micahlerner.com/)
 * [Marc Brooker](https://brooker.co.za/blog/)
 * [Hillel Wayne](https://www.hillelwayne.com/post/)
+* [Nick Higham](https://nhigham.com/blog/)

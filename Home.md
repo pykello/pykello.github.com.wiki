@@ -76,6 +76,8 @@ Parallel Computing
 * [user:Mike Andrews](https://stackoverflow.com/users/300290/mike-andrews)
 ### Security & Cryptography
 * [user:Maarten Bodewes](https://crypto.stackexchange.com/users/1172/maarten-bodewes-on-strike)
+### Math
+* [user:joriki](https://math.stackexchange.com/users/6622/joriki)
 
 ## Courses
 * [Parallel Computer Architecture and Programming](http://15418.courses.cs.cmu.edu/spring2016/lectures)
